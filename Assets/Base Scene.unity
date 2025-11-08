@@ -894,6 +894,7 @@ GameObject:
   - component: {fileID: 35707009}
   - component: {fileID: 35707008}
   - component: {fileID: 35707010}
+  - component: {fileID: 35707011}
   m_Layer: 0
   m_Name: Speciment Lab Door Frames
   m_TagString: Untagged
@@ -1038,6 +1039,20 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &35707011
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 35707007}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c033be9331b1439aba20929926c8909, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  animator: {fileID: 0}
+  id: 0
 --- !u!64 &35940126
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -10131,6 +10146,7 @@ GameObject:
   m_Component:
   - component: {fileID: 547864531}
   - component: {fileID: 547864532}
+  - component: {fileID: 547864533}
   m_Layer: 0
   m_Name: Entrance Door Switch
   m_TagString: Untagged
@@ -10224,6 +10240,27 @@ MonoBehaviour:
       events: []
     questEvent:
       events: []
+--- !u!95 &547864533
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 547864530}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: d4c4b19dd3955814bb785e870bc5a96d, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &549478107
 GameObject:
   m_ObjectHideFlags: 0
@@ -10748,7 +10785,7 @@ MonoBehaviour:
   visibilityRadius: 2
   onInteractEvent:
     id: 0
-    unityEventIsSynced: 0
+    unityEventIsSynced: 1
     unityEvent:
       m_PersistentCalls:
         m_Calls:
@@ -20106,7 +20143,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1133339151}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.113, y: -0.49, z: -1.5}
+  m_LocalPosition: {x: 0.113, y: -0.49, z: 0.51}
   m_LocalScale: {x: 0.053488, y: 5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -22604,6 +22641,7 @@ GameObject:
   - component: {fileID: 1306414391}
   - component: {fileID: 1306414392}
   - component: {fileID: 1306414393}
+  - component: {fileID: 1306414394}
   m_Layer: 0
   m_Name: Mini Ladders
   m_TagString: Untagged
@@ -22750,6 +22788,20 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &1306414394
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1306414390}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c033be9331b1439aba20929926c8909, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  animator: {fileID: 0}
+  id: 0
 --- !u!1 &1318329144
 GameObject:
   m_ObjectHideFlags: 0
@@ -24018,7 +24070,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1401484508}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.113, y: -0.49, z: -1.5}
+  m_LocalPosition: {x: 0.113, y: -0.49, z: -0.51}
   m_LocalScale: {x: 0.053488, y: 5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -27938,6 +27990,7 @@ GameObject:
   - component: {fileID: 1661102162}
   - component: {fileID: 1661102163}
   - component: {fileID: 1661102164}
+  - component: {fileID: 1661102165}
   m_Layer: 0
   m_Name: Entrance Lobby Doors
   m_TagString: Untagged
@@ -28081,6 +28134,20 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &1661102165
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1661102161}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c033be9331b1439aba20929926c8909, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  animator: {fileID: 0}
+  id: 0
 --- !u!1 &1669520207
 GameObject:
   m_ObjectHideFlags: 0
@@ -30481,7 +30548,7 @@ MonoBehaviour:
   listenFor: 1
   onEnterEvent:
     id: 0
-    unityEventIsSynced: 0
+    unityEventIsSynced: 1
     unityEvent:
       m_PersistentCalls:
         m_Calls:
@@ -46407,6 +46474,7 @@ GameObject:
   - component: {fileID: 4842034304806849754}
   - component: {fileID: 4842034304806849752}
   - component: {fileID: 4842034304806849753}
+  - component: {fileID: 4842034304806849755}
   m_Layer: 0
   m_Name: Secuirty Room Door
   m_TagString: Untagged
@@ -49285,6 +49353,7 @@ GameObject:
   - component: {fileID: 1233346447}
   - component: {fileID: 8359099662235507655}
   - component: {fileID: 8359099662235507656}
+  - component: {fileID: 8359099662235507657}
   m_Layer: 0
   m_Name: Elevator Shaft
   m_TagString: Untagged
@@ -65022,6 +65091,20 @@ BoxCollider:
   serializedVersion: 2
   m_Size: {x: 1.0000657, y: 0.14530942, z: 2.065249}
   m_Center: {x: 0.5000001, y: 0.062099695, z: 1.0325916}
+--- !u!114 &4842034304806849755
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1667096365479006541}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c033be9331b1439aba20929926c8909, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  animator: {fileID: 0}
+  id: 0
 --- !u!1 &4842206888079793813
 GameObject:
   m_ObjectHideFlags: 0
@@ -85877,6 +85960,20 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &8359099662235507657
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2155574010911932024}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c033be9331b1439aba20929926c8909, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  animator: {fileID: 0}
+  id: 0
 --- !u!1 &8366240930306878573
 GameObject:
   m_ObjectHideFlags: 0
